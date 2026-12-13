@@ -38,3 +38,13 @@ jobs:
 
       - name: End-to-end smoke test (real API process, mock model provider)
         run: scripts/smoke-test.sh
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+
+      - name: Evaluation scoring tests
+        run: node --test "tools/eval/**/*.test.mjs"
+
+      - name: RAG evaluation regression gate (mock provider)
+        run: scripts/eval.sh

@@ -44,6 +44,10 @@ record the settings that worked.
 
 ### 2. No evaluation set, so quality is unmeasured
 
+> **Update:** a first set now exists ([evaluation.md](evaluation.md): 32 questions, five documents, `scripts/eval.sh`).
+> It is only a baseline on the mock provider until it is run against a real model; the rest of this section
+> describes the gap as it stood at the checkpoint.
+
 Tests prove the mechanics (a citation maps to a retrieved chunk), not that answers are right. There is no
 set of questions with expected answers and sources, so there is no number for retrieval hit rate,
 groundedness, or how often the assistant wrongly says "unknown" or wrongly answers. Chunk size, overlap,

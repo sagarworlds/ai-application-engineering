@@ -15,6 +15,8 @@ node tools/mock-llm/server.mjs    # OpenAI-compatible fake provider on :5099
 dotnet run --project src/KnowledgeAssistant.Api
 scripts/smoke-test.sh             # real user flows against a running API + mock provider
 scripts/demo.sh                   # paced walkthrough of the same flows (DEMO_SPEED=0 for no pauses)
+scripts/eval.sh                   # RAG quality: golden questions, metrics, regression gate (see docs/evaluation.md)
+node --test "tools/eval/**/*.test.mjs"   # unit tests for the eval scoring
 ```
 
 ## Architecture rules
@@ -52,6 +54,7 @@ scripts/demo.sh                   # paced walkthrough of the same flows (DEMO_SP
 
 - Unit tests for pure logic and adapters; integration tests through `WebApplicationFactory` with real auth.
 - Any change touching data access needs a tenant-boundary test.
+- Any change to chunking, retrieval, prompts or answer validation: run `scripts/eval.sh` before and after.
 - Test names: `Method_Scenario_Expectation`.
 
 ## Git
