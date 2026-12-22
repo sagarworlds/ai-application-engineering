@@ -1,0 +1,18 @@
+{
+  "fileName": "travel-policy.pdf",
+  "title": "Travel Policy 2026",
+  "pages": [
+    {
+      "pageNumber": 1,
+      "text": "# Scope\n\nThis policy applies to all employees of Contoso who travel for business. It covers flights, rail, hotels, rental cars and meals.\n\n# Approval\n\nAll international trips need approval from the department head before booking. Domestic trips under 500 euros need no approval."
+    },
+    {
+      "pageNumber": 2,
+      "text": "# Booking\n\nFlights must be booked at least 14 days in advance through the corporate travel portal. Bookings made later need written approval from a director.\n\n## Travel class\n\nEconomy class is required for flights shorter than 6 hours. Premium economy is allowed for longer flights. Business class requires VP approval and is limited to flights over 10 hours.\n\n## Rail\n\nSecond class rail is the default. First class is allowed when the journey is longer than 4 hours."
+    },
+    {
+      "pageNumber": 3,
+      "text": "# Meals\n\nThe daily meal allowance is 45 euros. Alcohol is not reimbursed.\n\n# Hotels\n\nHotel rooms may cost up to 160 euros per night in capital cities and 120 euros elsewhere. Stays longer than 14 nights need finance approval.\n\n# Rental cars\n\nRental cars are allowed only when public transport takes more than twice as long. Choose a compact class vehicle."
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "fileName": "hr-benefits.pdf",
+  "title": "HR Benefits Handbook",
+  "pages": [
+    {
+      "pageNumber": 1,
+      "text": "# Annual leave\n\nFull-time employees receive 28 days of paid annual leave per year, plus public holidays. Up to 5 unused days can be carried over to the next year and must be used by 31 March.\n\n# Sick leave\n\nEmployees are paid in full for up to 10 sick days per year. A doctor's note is required after 3 consecutive days."
+    },
+    {
+      "pageNumber": 2,
+      "text": "# Parental leave\n\nPrimary caregivers receive 16 weeks of paid parental leave. Secondary caregivers receive 4 weeks. Leave can be taken within the first 12 months after birth or adoption.\n\n# Learning budget\n\nEvery employee has a learning budget of 1,200 euros per calendar year for courses, books and conferences. Manager approval is needed for single items above 500 euros.\n\n# Probation\n\nThe probation period is 6 months. Either side can end the contract with two weeks' notice during probation."
+    }
+  ]
+}

@@ -22,7 +22,8 @@ Ordered as in the [checkpoint](checkpoint-day11.md): the first two gate the move
 - ⏭ **Real provider run**: smoke test and demo against Azure OpenAI (or compatible); tune `Retrieval:MinScore`
 
 - ⏭ **Retrieval quality**: hybrid (keyword + vector) search, re-ranking, query rewriting using conversation history
-- ⏭ **Evaluation set**: golden questions with expected citations; track groundedness and unknown-answer precision
+- ✅ **Evaluation set** (first version): 32 golden questions, metrics and a regression gate, see `docs/evaluation.md`.
+  Still to do: run against a real provider, grow it with real documents, track results over time
 - ⏭ **Production search service**: Azure AI Search or pgvector adapter behind `IChunkRetriever`
 - ⏭ **Background ingestion**: queue + worker, document status (`Pending/Ready/Failed`), retries
 - ⏭ **PDF/DOCX extraction**: binary upload endpoint, text extraction (e.g. PdfPig / Azure Document Intelligence)

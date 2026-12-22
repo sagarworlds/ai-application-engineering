@@ -1,0 +1,14 @@
+{
+  "fileName": "remote-work-guidelines.pdf",
+  "title": "Remote Work Guidelines",
+  "pages": [
+    {
+      "pageNumber": 1,
+      "text": "# Eligibility\n\nEmployees may work remotely up to three days per week after completing their six-month probation. Core hours are 10:00 to 15:00 Central European Time, when everyone must be reachable.\n\n# Equipment\n\nThe company provides a laptop and one monitor for the home office. Equipment requests go through the IT service desk. A one-time home office allowance of 300 euros covers a desk or chair."
+    },
+    {
+      "pageNumber": 2,
+      "text": "# Working abroad\n\nWorking from another country is allowed for up to 20 days per calendar year and needs manager approval. Tax and social security rules can limit this, so inform HR first.\n\n# Security at home\n\nAlways connect through the company VPN. Do not use public Wi-Fi without the VPN. Lock your screen whenever you leave the workspace."
+    }
+  ]
+}

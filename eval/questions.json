@@ -1,0 +1,390 @@
+{
+  "description": "Golden questions for eval/corpus. answerable=true needs an answer that cites expect.file/page(/section) and contains every fact; answerable=false must come back as the unknown answer.",
+  "questions": [
+    {
+      "id": "travel-01",
+      "category": "direct",
+      "question": "How many days in advance must flights be booked?",
+      "answerable": true,
+      "expect": {
+        "file": "travel-policy.pdf",
+        "page": 2,
+        "section": "Booking",
+        "facts": [
+          "14"
+        ]
+      }
+    },
+    {
+      "id": "travel-02",
+      "category": "direct",
+      "question": "Who has to approve international trips?",
+      "answerable": true,
+      "expect": {
+        "file": "travel-policy.pdf",
+        "page": 1,
+        "section": "Approval",
+        "facts": [
+          "department head"
+        ]
+      }
+    },
+    {
+      "id": "travel-03",
+      "category": "paraphrase",
+      "question": "What is the cheapest cabin I am allowed on a 4 hour flight?",
+      "answerable": true,
+      "expect": {
+        "file": "travel-policy.pdf",
+        "page": 2,
+        "section": "Travel class",
+        "facts": [
+          "economy"
+        ]
+      }
+    },
+    {
+      "id": "travel-04",
+      "category": "direct",
+      "question": "When is business class permitted?",
+      "answerable": true,
+      "expect": {
+        "file": "travel-policy.pdf",
+        "page": 2,
+        "section": "Travel class",
+        "facts": [
+          "10 hours"
+        ]
+      }
+    },
+    {
+      "id": "travel-05",
+      "category": "direct",
+      "question": "How much can a hotel room cost in a capital city?",
+      "answerable": true,
+      "expect": {
+        "file": "travel-policy.pdf",
+        "page": 3,
+        "section": "Hotels",
+        "facts": [
+          "160"
+        ]
+      }
+    },
+    {
+      "id": "travel-06",
+      "category": "direct",
+      "question": "What is the daily meal allowance?",
+      "answerable": true,
+      "expect": {
+        "file": "travel-policy.pdf",
+        "page": 3,
+        "section": "Meals",
+        "facts": [
+          "45"
+        ]
+      }
+    },
+    {
+      "id": "travel-07",
+      "category": "paraphrase",
+      "question": "When can I take first class on the train?",
+      "answerable": true,
+      "expect": {
+        "file": "travel-policy.pdf",
+        "page": 2,
+        "section": "Rail",
+        "facts": [
+          "4 hours"
+        ]
+      }
+    },
+    {
+      "id": "remote-01",
+      "category": "paraphrase",
+      "question": "How many days per week can I work from home?",
+      "answerable": true,
+      "expect": {
+        "file": "remote-work-guidelines.pdf",
+        "page": 1,
+        "section": "Eligibility",
+        "facts": [
+          "three"
+        ]
+      }
+    },
+    {
+      "id": "remote-02",
+      "category": "direct",
+      "question": "What are the core hours?",
+      "answerable": true,
+      "expect": {
+        "file": "remote-work-guidelines.pdf",
+        "page": 1,
+        "section": "Eligibility",
+        "facts": [
+          "10:00",
+          "15:00"
+        ]
+      }
+    },
+    {
+      "id": "remote-03",
+      "category": "direct",
+      "question": "How much is the home office allowance?",
+      "answerable": true,
+      "expect": {
+        "file": "remote-work-guidelines.pdf",
+        "page": 1,
+        "section": "Equipment",
+        "facts": [
+          "300"
+        ]
+      }
+    },
+    {
+      "id": "remote-04",
+      "category": "paraphrase",
+      "question": "How many days a year can I work from abroad?",
+      "answerable": true,
+      "expect": {
+        "file": "remote-work-guidelines.pdf",
+        "page": 2,
+        "section": "Working abroad",
+        "facts": [
+          "20"
+        ]
+      }
+    },
+    {
+      "id": "remote-05",
+      "category": "direct",
+      "question": "Do I need a VPN on public Wi-Fi?",
+      "answerable": true,
+      "expect": {
+        "file": "remote-work-guidelines.pdf",
+        "page": 2,
+        "section": "Security at home",
+        "facts": [
+          "vpn"
+        ]
+      }
+    },
+    {
+      "id": "expense-01",
+      "category": "direct",
+      "question": "Above what amount do I need a receipt?",
+      "answerable": true,
+      "expect": {
+        "file": "expense-policy.pdf",
+        "page": 1,
+        "section": "Receipts",
+        "facts": [
+          "25"
+        ]
+      }
+    },
+    {
+      "id": "expense-02",
+      "category": "direct",
+      "question": "How long do I have to submit an expense claim?",
+      "answerable": true,
+      "expect": {
+        "file": "expense-policy.pdf",
+        "page": 1,
+        "section": "Deadline",
+        "facts": [
+          "30"
+        ]
+      }
+    },
+    {
+      "id": "expense-03",
+      "category": "reasoning",
+      "question": "Who approves a claim of 3,000 euros?",
+      "answerable": true,
+      "expect": {
+        "file": "expense-policy.pdf",
+        "page": 2,
+        "section": "Approval limits",
+        "facts": [
+          "director"
+        ]
+      }
+    },
+    {
+      "id": "expense-04",
+      "category": "direct",
+      "question": "What is the mileage rate for my private car?",
+      "answerable": true,
+      "expect": {
+        "file": "expense-policy.pdf",
+        "page": 2,
+        "section": "Mileage",
+        "facts": [
+          "0.30"
+        ]
+      }
+    },
+    {
+      "id": "security-01",
+      "category": "direct",
+      "question": "How long must passwords be?",
+      "answerable": true,
+      "expect": {
+        "file": "it-security-policy.pdf",
+        "page": 1,
+        "section": "Passwords",
+        "facts": [
+          "14"
+        ]
+      }
+    },
+    {
+      "id": "security-02",
+      "category": "direct",
+      "question": "Within how many hours must I report a stolen laptop?",
+      "answerable": true,
+      "expect": {
+        "file": "it-security-policy.pdf",
+        "page": 2,
+        "section": "Lost or stolen devices",
+        "facts": [
+          "2 hours"
+        ]
+      }
+    },
+    {
+      "id": "security-03",
+      "category": "paraphrase",
+      "question": "Is multi-factor authentication required for email?",
+      "answerable": true,
+      "expect": {
+        "file": "it-security-policy.pdf",
+        "page": 1,
+        "section": "Multi-factor authentication",
+        "facts": [
+          "mandatory"
+        ]
+      }
+    },
+    {
+      "id": "hr-01",
+      "category": "direct",
+      "question": "How many days of annual leave do I get?",
+      "answerable": true,
+      "expect": {
+        "file": "hr-benefits.pdf",
+        "page": 1,
+        "section": "Annual leave",
+        "facts": [
+          "28"
+        ]
+      }
+    },
+    {
+      "id": "hr-02",
+      "category": "paraphrase",
+      "question": "How many unused leave days can I carry over?",
+      "answerable": true,
+      "expect": {
+        "file": "hr-benefits.pdf",
+        "page": 1,
+        "section": "Annual leave",
+        "facts": [
+          "5"
+        ]
+      }
+    },
+    {
+      "id": "hr-03",
+      "category": "direct",
+      "question": "How many weeks of parental leave do primary caregivers get?",
+      "answerable": true,
+      "expect": {
+        "file": "hr-benefits.pdf",
+        "page": 2,
+        "section": "Parental leave",
+        "facts": [
+          "16"
+        ]
+      }
+    },
+    {
+      "id": "hr-04",
+      "category": "direct",
+      "question": "How big is the annual learning budget?",
+      "answerable": true,
+      "expect": {
+        "file": "hr-benefits.pdf",
+        "page": 2,
+        "section": "Learning budget",
+        "facts": [
+          "1,200"
+        ]
+      }
+    },
+    {
+      "id": "hr-05",
+      "category": "direct",
+      "question": "How long is the probation period?",
+      "answerable": true,
+      "expect": {
+        "file": "hr-benefits.pdf",
+        "page": 2,
+        "section": "Probation",
+        "facts": [
+          "6 months"
+        ]
+      }
+    },
+    {
+      "id": "unknown-01",
+      "category": "unrelated",
+      "question": "Who won the football world cup in 1998?",
+      "answerable": false
+    },
+    {
+      "id": "unknown-02",
+      "category": "unrelated",
+      "question": "What is the salary band for a senior engineer?",
+      "answerable": false
+    },
+    {
+      "id": "unknown-03",
+      "category": "near-miss",
+      "question": "How much is the company car allowance?",
+      "answerable": false
+    },
+    {
+      "id": "unknown-04",
+      "category": "near-miss",
+      "question": "What is the dress code in the office?",
+      "answerable": false
+    },
+    {
+      "id": "unknown-05",
+      "category": "near-miss",
+      "question": "Does the company pay for a gym membership?",
+      "answerable": false
+    },
+    {
+      "id": "unknown-06",
+      "category": "near-miss",
+      "question": "What is the notice period after the probation period ends?",
+      "answerable": false
+    },
+    {
+      "id": "unknown-07",
+      "category": "near-miss",
+      "question": "How many days of annual leave do part-time employees get?",
+      "answerable": false
+    },
+    {
+      "id": "unknown-08",
+      "category": "near-miss",
+      "question": "What is the policy on using personal phones for work calls?",
+      "answerable": false
+    }
+  ]
+}

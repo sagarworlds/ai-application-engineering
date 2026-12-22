@@ -14,6 +14,7 @@ unanswerable question and the tenant boundary. It is a capture of one real run o
 | Document | What it covers |
 |---|---|
 | [Day 11 checkpoint](docs/checkpoint-day11.md) | What works end to end, and the top five remaining gaps |
+| [Evaluation](docs/evaluation.md) | Golden questions, metrics, baseline, how to run against a real provider |
 | [Requirements](docs/01-requirements.md) | Use case, constraints, acceptance criteria |
 | [Architecture](docs/02-architecture.md) | Projects, security model, database schema, API contracts |
 | [Implementation plan](docs/03-implementation-plan.md) | Step-by-step plan and testing strategy |
@@ -340,9 +341,10 @@ tests/
   KnowledgeAssistant.UnitTests
   KnowledgeAssistant.Api.IntegrationTests
 scripts/
-  demo.sh, smoke-test.sh             guided demo and end-to-end checks (share lib/local-stack.sh)
+  demo.sh, smoke-test.sh, eval.sh    guided demo, end-to-end checks, RAG evaluation (share lib/local-stack.sh)
 tools/
   mock-llm                           dependency-free OpenAI-compatible stand-in
+  eval                               evaluation runner and scoring (data in eval/)
   demo-recorder                      turns a demo run into the video and screenshots
 docs/                                requirements, architecture, notes, checkpoint, demo assets
 .claude/                             skills (verify, add-endpoint, smoke-test) and guard hooks

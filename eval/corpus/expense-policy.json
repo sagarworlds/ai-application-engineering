@@ -1,0 +1,14 @@
+{
+  "fileName": "expense-policy.pdf",
+  "title": "Expense Policy",
+  "pages": [
+    {
+      "pageNumber": 1,
+      "text": "# Receipts\n\nA receipt is required for every expense above 25 euros. Expenses below 25 euros can be claimed with a short description instead.\n\n# Deadline\n\nExpense claims must be submitted within 30 days of the expense date. Claims submitted later are paid only with director approval."
+    },
+    {
+      "pageNumber": 2,
+      "text": "# Approval limits\n\nManagers approve claims up to 1,000 euros. Claims between 1,000 and 5,000 euros need director approval. Claims above 5,000 euros need CFO approval.\n\n# Mileage\n\nPrivate car use for business is reimbursed at 0.30 euros per kilometre. Keep a log with date, route and purpose.\n\n# Corporate card\n\nThe corporate card is for business expenses only. Personal purchases on the card must be repaid within 14 days."
+    }
+  ]
+}

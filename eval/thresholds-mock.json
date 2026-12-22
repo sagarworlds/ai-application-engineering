@@ -1,0 +1,7 @@
+{
+  "answerAccuracy": 0.85,
+  "answerRate": 0.9,
+  "citationAccuracy": 0.95,
+  "unknownRecall": 0.7,
+  "maxErrors": 0
+}

@@ -1,0 +1,14 @@
+{
+  "fileName": "it-security-policy.pdf",
+  "title": "IT Security Policy",
+  "pages": [
+    {
+      "pageNumber": 1,
+      "text": "# Passwords\n\nPasswords must be at least 14 characters long. Use a password manager approved by IT. Passwords must never be shared, even with colleagues or IT staff.\n\n# Multi-factor authentication\n\nMulti-factor authentication is mandatory for email, VPN and all cloud systems. Hardware security keys are issued to administrators."
+    },
+    {
+      "pageNumber": 2,
+      "text": "# Lost or stolen devices\n\nReport a lost or stolen laptop or phone to the IT service desk within 2 hours. The device will be wiped remotely.\n\n# Phishing\n\nReport suspicious emails using the Report Phishing button. Do not click links or open attachments from unknown senders.\n\n# USB storage\n\nUSB storage devices are blocked by default. Exceptions need written approval from the security team."
+    }
+  ]
+}
